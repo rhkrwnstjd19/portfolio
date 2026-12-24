@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>곽준성 포트폴리오</title>
+<meta name="claude:search" content="개발자 곽준성의 포트폴리오 사이트. 첫 화면에는 AR로 인식한 바닥 위에 프로젝트 여섯 개가 세워져 있고, 하나를 누르면 소개와 맡은 일로 이동한다. 모바일 게임, AR 게임, 앱, AI 에이전트 프로젝트를 담았다.">
+<meta name="description" content="게임, 앱, AI 서비스를 만드는 개발자 곽준성의 포트폴리오입니다.">
+<meta property="og:title" content="곽준성 포트폴리오">
+<meta property="og:description" content="게임, 앱, AI 서비스를 만드는 개발자 곽준성의 포트폴리오입니다.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gasoek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#opendesk">프로젝트로 바로 가기</a>
+
+<header class="hero">
+  <div class="intro">
+    <h1>곽준성</h1>
+    <p>AR 게임에서 시작해 모바일 앱과 AI 서비스까지 만듭니다.</p>
+    <a class="gh" href="https://github.com/rhkrwnstjd19">GitHub</a>
+  </div>
+  <nav class="stage" aria-label="프로젝트">
+    <div class="world" id="world">
+      <div class="floor" aria-hidden="true"></div>
+      <a class="stand" href="#murim" style="--x:-470;--z:-300;--w:300;--h:200;--d:1"><img src="img/murim-inventory.webp" alt=""><span>무림 히어로즈</span></a>
+      <a class="stand" href="#covlens" style="--x:350;--z:-330;--w:300;--h:231;--d:2"><img src="img/covlens-dashboard.webp" alt=""><span>CovLens</span></a>
+      <a class="stand" href="#opendesk" style="--x:40;--z:-150;--w:170;--h:344;--d:0"><img src="img/opendesk-home.webp" alt=""><span>OpenDesk</span></a>
+      <a class="stand" href="#revolution" style="--x:-195;--z:40;--w:158;--h:244;--d:3"><img src="img/rev-skeleton.webp" alt=""><span>게임레볼루션</span></a>
+      <a class="stand cut" href="#dive" style="--x:245;--z:90;--w:150;--h:189;--d:4"><img src="img/dive-diver.webp" alt=""><span>다이브 해커톤</span></a>
+      <a class="stand text" href="#final" style="--x:470;--z:20;--w:170;--h:110;--d:5"><b>AIM</b><span>파이널 프로젝트</span></a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section id="opendesk" class="opendesk">
+    <div class="wrap split">
+      <div class="copy">
+        <h2>OpenDesk</h2>
+        <p class="lead">하루의 시작과 끝을 함께하는 AI 동반자 앱입니다. 캐릭터가 있는 방에서 뉴스를 읽고, 집중하고, 일기를 씁니다.</p>
+        <p class="meta">팀 프로젝트, 2026년 3월부터 진행 중</p>
+        <h3>맡은 일</h3>
+        <ul>
+          <li>모바일 앱의 화면과 움직임을 만들었습니다. 홈 캐릭터의 연기, 뉴스 브리핑, 다이어리, 집중 타이머가 여기에 들어갑니다.</li>
+          <li>이메일 로그인과 AI 채팅을 서버에 연결했습니다.</li>
+          <li>앞서 만든 Unity 데스크톱 버전에서는 AI 에이전트와의 채팅, 캐릭터 상태와 애니메이션, 카메라를 구현했습니다.</li>
+        </ul>
+        <p class="tech">React Native, Expo, TypeScript, Reanimated, Skia, Three.js, Unity</p>
+      </div>
+      <div class="phones">
+        <img src="img/opendesk-news.webp" width="508" height="1100" alt="뉴스 브리핑 화면. 캐릭터가 신문을 펼쳐 들고 있다." loading="lazy">
+        <img src="img/opendesk-home.webp" width="780" height="1578" alt="홈 화면. 노을 지는 바닷가 방에서 캐릭터가 노트북을 쓰고 있다." loading="lazy">
+        <img src="img/opendesk-diary.webp" width="782" height="1043" alt="다이어리 화면. 펼친 공책에 일기가 적혀 있다." loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="covlens" class="covlens">
+    <div class="wrap">
+      <div class="row">
+        <div class="copy">
+          <h2>CovLens</h2>
+          <p class="lead">투자 계약의 약속이 지켜지는지 확인하는 AI 에이전트입니다. 계약 원문, 재무모델, 운영 실적을 서로 대조해 근거와 함께 알려 줍니다.</p>
+          <p class="meta">팀 프로젝트, KIC 국부펀드 AI 에이전트 공모전 본선 진출작, 2026년</p>
+          <p class="note">숫자는 코드가 계산하고, AI는 조항 해석과 원인 조사를 맡고, 최종 결정은 사람이 합니다.</p>
+        </div>
+        <div class="copy">
+          <h3>맡은 일</h3>
+          <ul>
+            <li>계약 원문에서 조항을 뽑아 규칙으로 바꾸고, 실적과 대조해 판정하는 백엔드를 만들었습니다.</li>
+            <li>기준을 벗어난 원인을 가설로 세우고 검증하는 흐름을 LangGraph로 구현했습니다.</li>
+            <li>문서 업로드부터 사람 검토, 보고서 발행까지 이어지는 화면을 만들고 자동 시험으로 확인했습니다.</li>
+          </ul>
+          <p class="tech">LangGraph, Claude, FastAPI, PostgreSQL, pgvector, Next.js</p>
+        </div>
+      </div>
+      <img class="wide" src="img/covlens-dashboard.webp" width="1440" height="1110" alt="CovLens 대시보드. 등록 자산, 점검 현황, 먼저 처리할 일이 보인다." loading="lazy">
+    </div>
+  </section>
+
+  <section id="final" class="final">
+    <div class="wrap">
+      <div class="row">
+        <div class="copy">
+          <h2>밈 틀 매칭 에이전트</h2>
+          <p class="lead">브랜드에 어울리는 밈을 찾아 숏폼 기획안으로 바꿔 주는 AI 에이전트입니다. 밈을 원본이 아니라 상황, 감정, 문장 구조로 나눠 저장합니다.</p>
+          <p class="meta">AIM, 부트캠프 파이널 프로젝트, 4인 팀, 2026년, 진행 중</p>
+        </div>
+        <div class="copy">
+          <h3>맡은 일</h3>
+          <ul>
+            <li>유튜브 쇼츠와 릴스에서 밈의 구조를 뽑는 추출기를 개발했습니다.</li>
+            <li>밈 데이터베이스를 설계하고, 요청의 감정에 맞는 밈을 고르는 매칭 엔진을 만들었습니다.</li>
+            <li>팀원이 만든 요청 이해 단계와 매칭 엔진을 하나의 흐름으로 이었습니다.</li>
+          </ul>
+          <p class="tech">Python, LangGraph, Gemini, MongoDB</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><b>요청 이해</b><span>한 줄 요청을 받고, 부족한 내용은 되묻습니다.</span></li>
+        <li class="mine"><b>밈 고르기</b><span>감정이 가장 가까운 밈을 데이터베이스에서 찾습니다.</span></li>
+        <li><b>기획안 쓰기</b><span>고른 밈의 구조에 브랜드 이야기를 담습니다. 개발하고 있습니다.</span></li>
+        <li><b>영상 만들기</b><span>기획안으로 짧은 영상을 만들 예정입니다.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="murim" class="murim">
+    <div class="wrap split">
+      <div class="copy">
+        <h2>무림 히어로즈</h2>
+        <p class="lead">무협과 서양 판타지를 섞은 방치형 모바일 RPG입니다. 영웅을 모아 팀을 짜고, 자동 전투로 성장시킵니다.</p>
+        <p class="meta">팀 프로젝트, 2024년부터</p>
+        <h3>맡은 일</h3>
+        <ul>
+          <li>적의 생성과 스테이지 진행, 퀘스트, 아이템과 재화 보상을 구현했습니다.</li>
+          <li>던전, 출석, 플레이어 스킬 화면을 만들고 실제 데이터와 연결했습니다.</li>
+          <li>레이드 영웅이 보스를 공격하지 않던 문제, 스테이지 전환 때 게임이 멈추던 문제를 고쳤습니다.</li>
+        </ul>
+        <p class="tech">Unity, C#, Spine, VContainer, UniTask, 뒤끝 서버</p>
+      </div>
+      <div class="stack">
+        <img src="img/murim-inventory.webp" width="1080" height="720" alt="인벤토리 화면. 재화와 약초 아이템이 칸마다 들어 있다." loading="lazy">
+        <img src="img/murim-dungeon.webp" width="1176" height="594" alt="영혼파편 던전, 은자 던전, 강화재료 던전이 있는 일일 던전 목록" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="revolution" class="revolution">
+    <div class="wrap">
+      <div class="row">
+        <div class="copy">
+          <h2>게임레볼루션</h2>
+          <p class="lead">걸어서 찾아간 던전에서, 카메라로 비춘 바닥 위의 몬스터와 싸우는 AR 모바일 RPG입니다.</p>
+          <p class="meta">대학교 졸업 과제, 3인 팀의 팀장, 2024년</p>
+          <a class="link" href="https://github.com/rhkrwnstjd19/RevolutionGames">코드 보기</a>
+        </div>
+        <div class="copy">
+          <h3>맡은 일</h3>
+          <ul>
+            <li>던전 전투와 결과 화면, 적과 보스 생성, 몬스터 포획과 펫을 구현했습니다.</li>
+            <li>로그인과 플레이어 데이터 저장을 만들었습니다.</li>
+            <li>던전 화면을 MVP 구조로 나눠 게임 데이터와 UI를 분리했습니다.</li>
+          </ul>
+          <p class="note">2023년에 2인 팀으로 만든 <a href="https://github.com/ovthemoon/DungeonHunter">Dungeon Hunter</a>의 AR과 스킬 코드를 바탕으로 확장했습니다.</p>
+          <p class="tech">Unity, C#, AR Foundation, ARCore, GPS</p>
+        </div>
+      </div>
+      <ol class="flow">
+        <li><img src="img/rev-map.webp" width="454" height="700" alt="지도 위에 주변 던전 목록이 떠 있다." loading="lazy"><span>지도에서 던전을 찾고</span></li>
+        <li><img src="img/rev-spider.webp" width="454" height="700" alt="골목 바닥에 나타난 거미 몬스터를 공격한다." loading="lazy"><span>바닥을 비춰 싸우고</span></li>
+        <li><img src="img/rev-skeleton.webp" width="454" height="700" alt="해골 보스에게 불덩이로 1656 피해를 입힌다." loading="lazy"><span>보스를 쓰러뜨리고</span></li>
+        <li><img src="img/rev-pet.webp" width="454" height="700" alt="공을 던져 초록색 몬스터를 잡으려 한다." loading="lazy"><span>공을 던져 펫으로 잡습니다</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="dive" class="dive">
+    <div class="wrap split">
+      <div class="copy">
+        <h2>다이브 해커톤</h2>
+        <p class="lead">역과 성당 같은 실제 장소를 찾아가 QR 찍기, 퀴즈, AR 전투 퀘스트를 푸는 모바일 게임입니다.</p>
+        <p class="meta">해커톤 참여작, 2024년 10월 4일부터 6일까지</p>
+        <h3>맡은 일</h3>
+        <ul>
+          <li>이미지를 인식해 시작하는 AR 전투와 총 발사, 최종 보스를 구현했습니다.</li>
+          <li>시작, 메뉴, 퀘스트 화면의 UI를 만들었습니다.</li>
+        </ul>
+        <p class="tech">Unity, C#, AR Foundation, ZXing</p>
+      </div>
+      <img class="diver" src="img/dive-diver.webp" width="415" height="523" alt="게임에 쓴 파란 잠수복 캐릭터 스티커" loading="lazy">
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>곽준성</p>
+    <a href="https://github.com/rhkrwnstjd19">github.com/rhkrwnstjd19</a>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
