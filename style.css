@@ -58,9 +58,9 @@ section{padding:clamp(72px,10vw,136px) 0}
 
 .opendesk{background:#43203f;color:#ffeadb}
 .phones{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:14px;align-items:center}
-.phones img{width:100%;aspect-ratio:1/2;object-fit:cover;border-radius:22px}
+.phones img{width:100%;aspect-ratio:780/1688;object-fit:cover;border-radius:22px}
 .phones img:nth-child(1){transform:translateY(34px)}
-.phones img:nth-child(3){transform:translateY(-34px);object-position:20% 0}
+.phones img:nth-child(3){transform:translateY(-34px)}
 
 .covlens{background:#fff;color:#111;padding-bottom:0}
 .covlens .wide{width:100%;margin-top:64px;height:clamp(240px,52vw,640px);object-fit:cover;object-position:top;border:1px solid #111;border-bottom:0}
